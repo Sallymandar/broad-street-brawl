@@ -1,0 +1,11 @@
+node_modules
+.vercel
+dist
+.grok
+artifacts
+screenshots
+assets
+*.log
+.env
+.env.*
+.node_modules.lock
