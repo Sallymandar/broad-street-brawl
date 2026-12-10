@@ -30,3 +30,5 @@ npm run dev
 ```
 
 The dev server listens on port 8080.
+
+Sprite sheets and the street background are bundled in `src/game/sheets.ts`, so the fighters still draw after a fresh clone.
